@@ -26,7 +26,7 @@ All of it is reachable from code and from an AI assistant, three ways:
 ## Quick start
 
 ```bash
-npm install github:Orkosi/orkosi-node
+npm install @orkosi/node
 ```
 
 ```js
@@ -58,18 +58,18 @@ How to get an API key: [orkosi.com/docs/ai-agents](https://orkosi.com/docs/ai-ag
 
 Every library is written from the same API document, so a method has the same name and the same arguments in each language, and none of them needs anything beyond what its language ships with (Java adds Jackson; Rust adds `serde_json` and `ureq`).
 
-| Language | Repository                                               | Install                                                          |
-| -------- | -------------------------------------------------------- | ---------------------------------------------------------------- |
-| Node.js  | [orkosi-node](https://github.com/Orkosi/orkosi-node)     | `npm install github:Orkosi/orkosi-node`                          |
-| Python   | [orkosi-python](https://github.com/Orkosi/orkosi-python) | `pip install git+https://github.com/Orkosi/orkosi-python.git`    |
-| Go       | [orkosi-go](https://github.com/Orkosi/orkosi-go)         | `go get github.com/Orkosi/orkosi-go`                             |
-| Ruby     | [orkosi-ruby](https://github.com/Orkosi/orkosi-ruby)     | `gem "orkosi", git: "https://github.com/Orkosi/orkosi-ruby.git"` |
-| PHP      | [orkosi-php](https://github.com/Orkosi/orkosi-php)       | Composer, from the repository: see its README                    |
-| Rust     | [orkosi-rust](https://github.com/Orkosi/orkosi-rust)     | `orkosi = { git = "https://github.com/Orkosi/orkosi-rust" }`     |
-| .NET     | [orkosi-dotnet](https://github.com/Orkosi/orkosi-dotnet) | A project reference: see its README                              |
-| Java     | [orkosi-java](https://github.com/Orkosi/orkosi-java)     | `mvn install` from the repository: see its README                |
+| Language | Repository                                               | Install                                           |
+| -------- | -------------------------------------------------------- | ------------------------------------------------- |
+| Node.js  | [orkosi-node](https://github.com/Orkosi/orkosi-node)     | `npm install @orkosi/node`                        |
+| Python   | [orkosi-python](https://github.com/Orkosi/orkosi-python) | `pip install orkosi`                              |
+| Go       | [orkosi-go](https://github.com/Orkosi/orkosi-go)         | `go get github.com/Orkosi/orkosi-go`              |
+| Ruby     | [orkosi-ruby](https://github.com/Orkosi/orkosi-ruby)     | `gem install orkosi`                              |
+| PHP      | [orkosi-php](https://github.com/Orkosi/orkosi-php)       | `composer require orkosi/orkosi-php`              |
+| Rust     | [orkosi-rust](https://github.com/Orkosi/orkosi-rust)     | `cargo add orkosi`                                |
+| .NET     | [orkosi-dotnet](https://github.com/Orkosi/orkosi-dotnet) | `dotnet add package Orkosi`                       |
+| Java     | [orkosi-java](https://github.com/Orkosi/orkosi-java)     | `mvn install` from the repository: see its README |
 
-The libraries install from their repositories today. The packages on npm, PyPI, RubyGems, Packagist, crates.io, NuGet and Maven Central follow.
+Each library is on the registry of its language, except Java, which installs from its repository until it is on Maven Central.
 
 ## For AI assistants and automation
 
