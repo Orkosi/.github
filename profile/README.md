@@ -81,6 +81,7 @@ Each library is on the registry of its language, except Java, which installs fro
 | Gemini CLI extension | [orkosi-gemini-extension](https://github.com/Orkosi/orkosi-gemini-extension) | The MCP server and its instructions for Gemini                 |
 | Agent Skill          | [orkosi-skill](https://github.com/Orkosi/orkosi-skill)                       | A skill for Claude and any agent that reads Agent Skills       |
 | MCP server           | [orkosi-mcp](https://github.com/Orkosi/orkosi-mcp)                           | The remote address and how any MCP client adds it              |
+| Agent plugin         | [orkosi-plugin](https://github.com/Orkosi/orkosi-plugin)                     | The MCP server and a skill for Copilot CLI, Hermes and Kiro    |
 | n8n node             | [n8n-nodes-orkosi](https://github.com/Orkosi/n8n-nodes-orkosi)               | Products, tasks, social posts and free tools in a workflow     |
 
 Any other client connects to the MCP server directly: `https://orkosi.com/api/v1/public/mcp`.
